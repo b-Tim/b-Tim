@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**b-Tim/b-Tim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Muhammadali.
 
-Here are some ideas to get you started:
+I'm a beginner Python programmer interested in Artificial Intelligence and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently Learning
+- Python Programming
+- Object-Oriented Programming (OOP)
+- Iterators and Generators
+- Multithreading and Multiprocessing
+- Async Programming
+
+### Interests
+- Artificial Intelligence (AI)
+- Automation
+- Backend Development
+- Problem Solving
+
+### My Projects
+- [Python 15 Exercises](https://github.com/b-Tim/python-15-exercises) — My Python practice projects.
+
+### My Goals
+To become a skilled software developer and build useful AI-powered applications.
+
+---
+
+I'm learning, practicing, and improving every day! 🚀
