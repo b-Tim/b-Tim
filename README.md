@@ -32,7 +32,7 @@ I'm currently exploring Python, machine learning, AI systems, and intelligent ap
 
 ### My Projects
 - [Python 15 Exercises](https://github.com/b-Tim/python-15-exercises) — My Python practice projects.
-- [View Repository](https://github.com/b-Tim/TezBozor)) — My Python practice projects.
+- [TezBozor](https://github.com/b-Tim/TezBozor) — My Python practice projects.
 
 ### 🎯 Current Goals
 
