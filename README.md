@@ -1,4 +1,4 @@
-# Hi, I'm [Muhammadali] 👋
+# Hi, I'm Muhammadali 👋
 
 ### Aspiring AI Engineer | Python Developer | AI & Machine Learning Enthusiast
 
